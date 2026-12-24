@@ -102,3 +102,23 @@ Use forensic copies to preserve original evidence.
 - EXIF metadata extraction
 - Chain of custody documentation
 - Expanded automated testing
+
+## Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### 2. Digital Evidence Analysis
+![Evidence Analysis](screenshots/evidence-analysis.png)
+
+### 3. Evidence Integrity Verification
+![Integrity Verification](screenshots/integrity-verification.png)
+
+### 4. File Carving Engine
+![File Carving](screenshots/file-carving.png)
+
+### 5. Automated Forensic Reporting
+![Report Generation](screenshots/report-generation.png)
+
+### 6. Automated Unit Testing
+![Automated Testing](screenshots/automated-tests.png)
